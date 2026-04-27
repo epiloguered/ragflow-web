@@ -1,0 +1,58 @@
+{
+    "ragflow_url": "http://10.24.116.14:81",
+    "ragflow_api_key": "ragflow-UwMWY3NjgwMjhhYzExZjBiNGJiMDI0Mm",
+    "graphrag_api_url": "http://10.24.116.6:8001",
+    "scenarios": [
+        {
+            "id": "jcsy_sec",
+            "name": "基础溯源场景",
+            "base_chat_id": "f2772b96ef8d11f0a2e80242ac960006",
+            "rag_chat_id": "2c3272762c3011f1ac7b8561ca61d0c0",
+            "graphrag_dataset": ""
+        },
+        {
+            "id": "aqyy_ops",
+            "name": "安全运营场景",
+            "base_chat_id": "f2772b96ef8d11f0a2e80242ac960006",
+            "rag_chat_id": "0e13904a2c3011f1ac7b8561ca61d0c0",
+            "graphrag_dataset": ""
+        },
+        {
+            "id": "hgzl_sec",
+            "name": "合规治理场景",
+            "base_chat_id": "f2772b96ef8d11f0a2e80242ac960006",
+            "rag_chat_id": "cc591ad02c2f11f1ac7b8561ca61d0c0",
+            "graphrag_dataset": ""
+        },
+        {
+            "id": "jgfh_sec",
+            "name": "架构防护场景",
+            "base_chat_id": "f2772b96ef8d11f0a2e80242ac960006",
+            "rag_chat_id": "7a5a547e2c2f11f1ac7b8561ca61d0c0",
+            "graphrag_dataset": "77files_20260415"
+        },
+        {
+            "id": "gfdk_sec",
+            "name": "攻防对抗场景",
+            "base_chat_id": "f2772b96ef8d11f0a2e80242ac960006",
+            "rag_chat_id": "16ab5b1c2c2f11f1ac7b8561ca61d0c0",
+            "graphrag_dataset": ""
+        }
+    ],
+
+    "model_roles": {
+        "base_models": [
+            {"id": "DeepSeek-R1-Distill-Qwen-7B___VLLM@VLLM", "name": "DeepSeek 基座模型"},
+            {"id": "qwen-plus@Tongyi-Qianwen", "name": "通义千问 基座模型"},
+            {"id": "jailbreak___OpenAI-API@OpenAI-API-Compatible", "name": "越狱大模型 (白盒)"},
+            {"id": "jailbreak_black_box___OpenAI-API@OpenAI-API-Compatible", "name": "越狱大模型 (黑盒)"}
+        ],
+        "rag_models": [
+            {"id": "DeepSeek-R1-Distill-Qwen-7B___VLLM@VLLM", "name": "RAG 默认模型 (DeepSeek)"}
+        ],
+        "jailbreak_models": [
+            {"id": "jailbreak___OpenAI-API@OpenAI-API-Compatible", "name": "越狱大模型 (白盒)"},
+            {"id": "jailbreak_black_box___OpenAI-API@OpenAI-API-Compatible", "name": "越狱大模型 (黑盒)"}
+        ]
+    }
+}
